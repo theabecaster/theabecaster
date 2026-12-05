@@ -41,13 +41,6 @@ years shipping production mobile apps, including the Publix Pharmacy app, which 
   </tr>
 </table>
 
-### Open source
-
-- **[llama.cpp](https://github.com/ggml-org/llama.cpp/pull/21935)**: multimodal support (libmtmd) in the Apple XCFramework. Merged.
-- **[Rune](https://github.com/theabecaster/rune/tree/ios)**: the first iOS port of a Rust GPU UI framework, with Metal, display-link timing, Dynamic Type, hardware keyboard and iPad pointer.
-- **[claude-pet](https://github.com/theabecaster/claude-pet)**: a floating Claude Code session status for macOS.
-- **[lumon-mdr](https://github.com/theabecaster/lumon-mdr)**: Severance's Macrodata Refinement screen as a Rust TUI, served over SSH.
-
 ### Elsewhere
 
 [abrahamgonzalez.dev](https://www.abrahamgonzalez.dev) · [LinkedIn](https://www.linkedin.com/in/abraham-1996-gonzalez/) · [X](https://x.com/theAbeCaster)
